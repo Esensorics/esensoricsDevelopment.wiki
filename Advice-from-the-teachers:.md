@@ -1,5 +1,3 @@
-Advice from the teachers:
-
 Explore the boundaries of technology interaction design wise.
 The way how it works and looks needs to be interesting.
 If you can fool an user into thinking is real, you have done the job. 
